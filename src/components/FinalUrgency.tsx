@@ -3,7 +3,7 @@ import { Shield } from 'lucide-react';
 
 const FinalUrgency: React.FC = () => {
   const handleFinalCTAClick = () => {
-    window.open('https://pay.hotmart.com/Y103682962N?checkoutMode=10', '_blank');
+    window.open('https://pay.hotmart.com/J103510772G?off=zr7febox', '_blank');
   };
 
   return (

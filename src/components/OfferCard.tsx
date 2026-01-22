@@ -4,7 +4,7 @@ import tapetesAmigurumi from '../assets/images/tapetes-amigurumi.png';
 
 const OfferCard: React.FC = () => {
   const handleCTAClick = () => {
-    window.open('https://pay.hotmart.com/Y103682962N?checkoutMode=10', '_blank');
+    window.open('https://pay.hotmart.com/J103510772G?off=zr7febox', '_blank');
   };
 
   return (
